@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu – Menu Sehat MBG</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Menu Sehat MBG</h1>
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="menu.html">Menu</a>
+            <a href="tips-sehat.html">Tips</a>
+            <a href="galeri.html">Galeri</a>
+            <a href="testimoni.html">Testimoni</a>
+            <a href="faq.html">FAQ</a>
+            <a href="tentang.html">Tentang</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <div id="controls" style="text-align:center; margin-top:20px;">
+        <input type="text" id="searchBar" placeholder="Cari menu...">
+        <select id="filterSelect">
+            <option value="all">Semua</option>
+            <option value="rendah lemak">Rendah Lemak</option>
+            <option value="tinggi protein">Tinggi Protein</option>
+            <option value="diet">Diet</option>
+        </select>
+    </div>
+
+    <section id="menu-section">
+        <div class="menu-container" id="menuList"></div>
+    </section>
+
+    <div class="detail-modal" id="detailModal">
+        <div class="detail-content" id="modalContent"></div>
+    </div>
+
+    <footer>
+        <p>© 2025 Menu Sehat MBG – Hidup Sehat Dimulai dari Pilihanmu</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
